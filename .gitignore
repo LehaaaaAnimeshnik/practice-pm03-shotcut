@@ -1,0 +1,5 @@
+media/
+exports/
+proxies/
+*.tmp
+.env
